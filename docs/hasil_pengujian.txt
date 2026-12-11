@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/claude/klinikcare
+configfile: pytest.ini
+testpaths: tests
+plugins: platformdirs-4.13.0, anyio-4.16.0
+collected 139 items
+
+tests/test_auth.py ................                                      [ 11%]
+tests/test_database_persistence.py .........                             [ 17%]
+tests/test_gui.py ...................                                    [ 31%]
+tests/test_master_data.py .......................                        [ 48%]
+tests/test_permissions.py .......                                        [ 53%]
+tests/test_pharmacy_billing.py ..........................                [ 71%]
+tests/test_reports_backup.py ....................                        [ 86%]
+tests/test_visits_exam.py ...................                            [100%]
+
+============================= 139 passed in 4.88s ==============================
