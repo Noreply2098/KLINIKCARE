@@ -1,0 +1,72 @@
+﻿Tanggal,Antrean,No. RM,Pasien,Dokter,Status,Keluhan
+28-11-2026,1,RM-000017,Bayu Setiawan,dr. Andi Prasetyo,Selesai,Gatal dan kemerahan pada kulit
+28-11-2026,2,RM-000010,Maya Kusuma,dr. Andi Prasetyo,Selesai,Demam dan batuk 3 hari
+28-11-2026,3,RM-000003,Agus Wijaya,dr. Andi Prasetyo,Selesai,Demam dan batuk 3 hari
+28-11-2026,4,RM-000014,Fitri Handayani,dr. Andi Prasetyo,Selesai,Kontrol kesehatan rutin
+30-11-2026,1,RM-000020,Yuni Astuti,dr. Andi Prasetyo,Selesai,Sakit tenggorokan
+30-11-2026,2,RM-000011,Dimas Anggara,dr. Andi Prasetyo,Selesai,Demam dan batuk 3 hari
+30-11-2026,3,RM-000015,Joko Susilo,dr. Andi Prasetyo,Selesai,Sakit tenggorokan
+30-11-2026,4,RM-000008,Lina Marlina,dr. Andi Prasetyo,Selesai,Sesak napas ringan
+30-11-2026,1,RM-000012,Nadia Safitri,"dr. Sari Wulandari, Sp.A",Selesai,Sesak napas ringan
+30-11-2026,2,RM-000006,Putri Ayu Ningrum,"dr. Sari Wulandari, Sp.A",Selesai,Pusing dan pegal-pegal
+30-11-2026,3,RM-000009,Hendra Gunawan,"dr. Sari Wulandari, Sp.A",Selesai,Diare sejak kemarin
+01-12-2026,1,RM-000012,Nadia Safitri,dr. Andi Prasetyo,Selesai,Luka lecet di lutut
+01-12-2026,2,RM-000006,Putri Ayu Ningrum,dr. Andi Prasetyo,Selesai,Batuk berdahak 1 minggu
+01-12-2026,3,RM-000018,Citra Dewanti,dr. Andi Prasetyo,Selesai,Gatal dan kemerahan pada kulit
+01-12-2026,4,RM-000022,Wulan Sari,dr. Andi Prasetyo,Selesai,Sakit tenggorokan
+01-12-2026,1,RM-000009,Hendra Gunawan,"dr. Sari Wulandari, Sp.A",Selesai,Demam dan batuk 3 hari
+01-12-2026,2,RM-000003,Agus Wijaya,"dr. Sari Wulandari, Sp.A",Selesai,Diare sejak kemarin
+01-12-2026,3,RM-000001,Budi Santoso,"dr. Sari Wulandari, Sp.A",Selesai,Diare sejak kemarin
+02-12-2026,1,RM-000022,Wulan Sari,dr. Andi Prasetyo,Selesai,Diare sejak kemarin
+02-12-2026,2,RM-000012,Nadia Safitri,dr. Andi Prasetyo,Selesai,Nyeri ulu hati dan mual
+02-12-2026,3,RM-000017,Bayu Setiawan,dr. Andi Prasetyo,Selesai,Demam dan batuk 3 hari
+02-12-2026,1,RM-000021,Galih Pratama,"dr. Sari Wulandari, Sp.A",Selesai,Sesak napas ringan
+02-12-2026,2,RM-000010,Maya Kusuma,"dr. Sari Wulandari, Sp.A",Selesai,Demam dan batuk 3 hari
+02-12-2026,3,RM-000001,Budi Santoso,"dr. Sari Wulandari, Sp.A",Dibatalkan,Pusing dan pegal-pegal
+02-12-2026,4,RM-000014,Fitri Handayani,"dr. Sari Wulandari, Sp.A",Selesai Diperiksa,Sesak napas ringan
+03-12-2026,1,RM-000018,Citra Dewanti,dr. Andi Prasetyo,Selesai,Sakit tenggorokan
+03-12-2026,2,RM-000002,Siti Aminah,dr. Andi Prasetyo,Dibatalkan,Luka lecet di lutut
+03-12-2026,3,RM-000021,Galih Pratama,dr. Andi Prasetyo,Selesai,Gatal dan kemerahan pada kulit
+03-12-2026,1,RM-000009,Hendra Gunawan,"dr. Sari Wulandari, Sp.A",Selesai,Kontrol kesehatan rutin
+03-12-2026,2,RM-000011,Dimas Anggara,"dr. Sari Wulandari, Sp.A",Selesai Diperiksa,Sesak napas ringan
+03-12-2026,3,RM-000007,Eko Prabowo,"dr. Sari Wulandari, Sp.A",Selesai Diperiksa,Sesak napas ringan
+04-12-2026,1,RM-000005,Rudi Hartono,dr. Andi Prasetyo,Selesai,Batuk berdahak 1 minggu
+04-12-2026,2,RM-000023,Anton Kurniawan,dr. Andi Prasetyo,Selesai,Gatal dan kemerahan pada kulit
+04-12-2026,1,RM-000009,Hendra Gunawan,"dr. Sari Wulandari, Sp.A",Selesai,Luka lecet di lutut
+04-12-2026,2,RM-000010,Maya Kusuma,"dr. Sari Wulandari, Sp.A",Selesai,Demam dan batuk 3 hari
+04-12-2026,3,RM-000002,Siti Aminah,"dr. Sari Wulandari, Sp.A",Selesai,Sakit tenggorokan
+04-12-2026,4,RM-000024,Mega Puspita,"dr. Sari Wulandari, Sp.A",Dibatalkan,Nyeri ulu hati dan mual
+05-12-2026,1,RM-000017,Bayu Setiawan,dr. Andi Prasetyo,Selesai,Nyeri ulu hati dan mual
+05-12-2026,2,RM-000022,Wulan Sari,dr. Andi Prasetyo,Selesai,Diare sejak kemarin
+07-12-2026,1,RM-000010,Maya Kusuma,dr. Andi Prasetyo,Selesai,Nyeri ulu hati dan mual
+07-12-2026,2,RM-000021,Galih Pratama,dr. Andi Prasetyo,Selesai,Nyeri ulu hati dan mual
+07-12-2026,3,RM-000004,Dewi Lestari,dr. Andi Prasetyo,Selesai,Diare sejak kemarin
+07-12-2026,1,RM-000016,Ani Rahayu,"dr. Sari Wulandari, Sp.A",Selesai,Luka lecet di lutut
+07-12-2026,2,RM-000013,Rizki Ramadhan,"dr. Sari Wulandari, Sp.A",Selesai,Gatal dan kemerahan pada kulit
+08-12-2026,1,RM-000004,Dewi Lestari,dr. Andi Prasetyo,Selesai Diperiksa,Pusing dan pegal-pegal
+08-12-2026,2,RM-000011,Dimas Anggara,dr. Andi Prasetyo,Selesai Diperiksa,Sesak napas ringan
+08-12-2026,3,RM-000009,Hendra Gunawan,dr. Andi Prasetyo,Selesai,Kontrol kesehatan rutin
+08-12-2026,1,RM-000011,Dimas Anggara,"dr. Sari Wulandari, Sp.A",Dibatalkan,Sakit tenggorokan
+08-12-2026,2,RM-000002,Siti Aminah,"dr. Sari Wulandari, Sp.A",Selesai,Gatal dan kemerahan pada kulit
+09-12-2026,1,RM-000016,Ani Rahayu,dr. Andi Prasetyo,Selesai,Pusing dan pegal-pegal
+09-12-2026,2,RM-000011,Dimas Anggara,dr. Andi Prasetyo,Selesai,Nyeri ulu hati dan mual
+09-12-2026,1,RM-000011,Dimas Anggara,"dr. Sari Wulandari, Sp.A",Selesai,Pusing dan pegal-pegal
+09-12-2026,2,RM-000008,Lina Marlina,"dr. Sari Wulandari, Sp.A",Selesai,Demam dan batuk 3 hari
+09-12-2026,3,RM-000015,Joko Susilo,"dr. Sari Wulandari, Sp.A",Selesai,Diare sejak kemarin
+09-12-2026,4,RM-000007,Eko Prabowo,"dr. Sari Wulandari, Sp.A",Selesai,Pusing dan pegal-pegal
+10-12-2026,1,RM-000015,Joko Susilo,dr. Andi Prasetyo,Selesai Diperiksa,Sesak napas ringan
+10-12-2026,2,RM-000007,Eko Prabowo,dr. Andi Prasetyo,Selesai,Sakit tenggorokan
+10-12-2026,3,RM-000012,Nadia Safitri,dr. Andi Prasetyo,Selesai,Sakit tenggorokan
+10-12-2026,4,RM-000009,Hendra Gunawan,dr. Andi Prasetyo,Selesai,Gatal dan kemerahan pada kulit
+10-12-2026,1,RM-000007,Eko Prabowo,"dr. Sari Wulandari, Sp.A",Selesai Diperiksa,Sakit tenggorokan
+10-12-2026,2,RM-000001,Budi Santoso,"dr. Sari Wulandari, Sp.A",Selesai,Gatal dan kemerahan pada kulit
+11-12-2026,1,RM-000018,Citra Dewanti,dr. Andi Prasetyo,Selesai,Gatal dan kemerahan pada kulit
+11-12-2026,2,RM-000020,Yuni Astuti,dr. Andi Prasetyo,Selesai Diperiksa,Gatal dan kemerahan pada kulit
+11-12-2026,3,RM-000024,Mega Puspita,dr. Andi Prasetyo,Diperiksa,Gatal dan kemerahan pada kulit
+11-12-2026,4,RM-000007,Eko Prabowo,dr. Andi Prasetyo,Menunggu,Batuk berdahak 1 minggu
+11-12-2026,5,RM-000005,Rudi Hartono,dr. Andi Prasetyo,Menunggu,Kontrol kesehatan rutin
+11-12-2026,1,RM-000022,Wulan Sari,"dr. Sari Wulandari, Sp.A",Selesai,Sakit tenggorokan
+11-12-2026,2,RM-000023,Anton Kurniawan,"dr. Sari Wulandari, Sp.A",Selesai Diperiksa,Kontrol kesehatan rutin
+11-12-2026,3,RM-000019,Tono Wibowo,"dr. Sari Wulandari, Sp.A",Diperiksa,Kontrol kesehatan rutin
+11-12-2026,4,RM-000018,Citra Dewanti,"dr. Sari Wulandari, Sp.A",Menunggu,Pusing dan pegal-pegal
+11-12-2026,5,RM-000020,Yuni Astuti,"dr. Sari Wulandari, Sp.A",Menunggu,Diare sejak kemarin
